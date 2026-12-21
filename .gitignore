@@ -1,0 +1,6 @@
+# Private or generated files: never upload these
+/Tools/BlenderBridge/.bridge_token
+/Tools/BlenderBridge/shots/
+/Tools/BlenderBridge/settings.json
+__pycache__/
+*.blend1

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "claudeforge": {
+      "command": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\5.3\\python\\bin\\python.exe",
+      "args": ["Tools/BlenderBridge/blender_mcp_server.py"]
+    }
+  }
+}
