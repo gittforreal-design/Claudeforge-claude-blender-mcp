@@ -28,7 +28,13 @@ Nothing else. It runs on the Python that comes inside Blender.
 Download this repository (green **Code** button, then **Download ZIP**, and unzip it). Then tell your Claude this prompt, in your own project:
 
 ```
-Set up the Claudeforge Blender MCP in this project, from the Claudeforge-claude-blender-mcp folder I downloaded.
+Set up the Claudeforge Blender MCP in this project. I have already downloaded it.
+
+First find it. Look in my Downloads, Desktop and Documents folders for a folder whose name starts with
+"Claudeforge-claude-blender-mcp". A ZIP from GitHub unzips as "Claudeforge-claude-blender-mcp-main", and often
+as a folder of that name inside another folder of the same name, so look one level deeper too. The right
+folder is the one that contains Tools/BlenderBridge/blender_mcp_server.py. If there is only a .zip file,
+unzip it. If you can't find it, ask me where it is instead of guessing or downloading something else.
 
 1. Copy its Tools/BlenderBridge folder into this project, at Tools/BlenderBridge.
 2. Add a server named "claudeforge" to this project's .mcp.json, the way mcp.example.json shows. Its command
@@ -46,7 +52,7 @@ Set up the Claudeforge Blender MCP in this project, from the Claudeforge-claude-
 
 ## Set it up by hand
 
-1. **Download it.** On this page click the green **Code** button, then **Download ZIP**, and unzip it.
+1. **Download it.** On this page click the green **Code** button, then **Download ZIP**, and unzip it. The unzipped folder is called `Claudeforge-claude-blender-mcp-main`.
 
 2. **Copy the folder.** Put the `Tools/BlenderBridge` folder inside your own project, at `Tools/BlenderBridge`.
 
