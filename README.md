@@ -148,3 +148,7 @@ The `examples` folder has three step-by-step build scripts to try watch mode wit
 **Nothing happens when I use the Ask Claude menu.** Claude only hears those requests while `Wait-ForAsk.ps1` is running. Ask Claude to run it in the background.
 
 **I want my normal right-click menu back.** Press **E** for it at any time, or switch the Ask Claude menu off in the **Claude MCP** top-bar menu.
+
+## License
+
+Claudeforge is free to use, change and share, but it must keep its name and its credit, and it may not be sold. See the [LICENSE](LICENSE) file for the exact terms. Anything you make with it is yours.

@@ -1,0 +1,59 @@
+Claudeforge License
+
+Copyright (c) 2026 Gitt (github.com/gittforreal-design). All rights reserved.
+
+"Claudeforge" means everything in this repository: the Blender bridge, the MCP
+server, the scripts, the examples and the documentation.
+
+
+WHAT YOU MAY DO
+
+You may, free of charge:
+
+1. Use Claudeforge, for personal or commercial projects. Anything you make
+   with it (models, animations, games, pictures) is entirely yours.
+
+2. Change Claudeforge for your own use, to fix it or make it fit your setup.
+
+3. Share Claudeforge with others, changed or unchanged, as long as you follow
+   the rules below.
+
+
+WHAT YOU MAY NOT DO
+
+1. Do not rename it. Claudeforge must keep the name "Claudeforge" wherever it
+   shows that name: in Blender's menus and messages, in the MCP server's name,
+   and in its documentation. You may not release it, or a changed version of
+   it, under a different name.
+
+2. Do not pass it off as your own. You may not remove or change the credit to
+   the original author, or claim that you made Claudeforge.
+
+3. Do not remove this license. Every copy you share must include this file,
+   unchanged.
+
+4. Do not sell it. You may not charge money for Claudeforge itself, or for a
+   changed version of it, or include it in something you sell as a tool. This
+   does not stop you selling what you make with it (see "What you may do").
+
+5. Do not hide your changes. If you share a changed version, say clearly that
+   it has been changed from the original, and link to the original:
+   https://github.com/gittforreal-design/Claudeforge-claude-blender-mcp
+
+
+NO WARRANTY
+
+Claudeforge is provided "as is", without warranty of any kind. It runs code
+inside Blender on your computer; you use it at your own risk. The author is not
+liable for any damage, lost work or other loss arising from its use.
+
+
+IF YOU BREAK THESE RULES
+
+Your permission to use and share Claudeforge ends automatically if you break
+any rule above.
+
+
+ANYTHING ELSE
+
+For permission to do something this license does not allow, ask the author.
