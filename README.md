@@ -2,8 +2,9 @@
 
 setting up the mcp 
 
-not much to say when u have it downloaded Say to your claude agent
-"
+## How For your Ai to set it up  
+"Tell your Claude this prompt
+
 ```
 Set up the Claudeforge Blender MCP in this project, from the Claudeforge-claude-blender-mcp folder I downloaded.
 
