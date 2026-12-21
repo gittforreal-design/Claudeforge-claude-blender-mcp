@@ -2,7 +2,7 @@
 
 setting up the mcp 
 
-## How ypur Ai can set it up  
+## How your Ai can set it up  
 Tell your Claude this prompt
 
 ```
